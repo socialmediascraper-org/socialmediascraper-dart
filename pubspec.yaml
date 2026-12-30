@@ -1,0 +1,9 @@
+name: socialmediascraper
+description: Official zero-dependency Dart & Flutter SDK for Social Media Scraper (socialmediascraper.org) — 197 live social media data API operations across 25 platforms.
+version: 1.0.1
+homepage: https://socialmediascraper.org/
+repository: https://github.com/socialmediascraper-org/socialmediascraper-dart
+documentation: https://socialmediascraper.org/apis/
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
